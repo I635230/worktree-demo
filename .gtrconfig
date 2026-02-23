@@ -1,0 +1,13 @@
+# gtr (git-worktree-runner) 設定ファイル
+# worktree 作成時に自動で .env コピーと npm install を実行します。
+#
+# インストール: https://github.com/miriwo/gtr
+# 使い方:
+#   gtr new feature/a
+#   → worktree 作成 + .env コピー + npm install が一括で行われます
+
+[copy]
+include = .env
+
+[hooks]
+postCreate = npm install
